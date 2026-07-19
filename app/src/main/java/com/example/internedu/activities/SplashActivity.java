@@ -1,4 +1,27 @@
 package com.example.internedu.activities;
 
-public class SplashActivity {
+import android.content.Intent;
+import android.os.Bundle;
+
+import androidx.appcompat.app.AppCompatActivity;
+
+import com.example.internedu.R;
+
+public class SplashActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_splash);
+
+        findViewById(android.R.id.content).postDelayed(() -> {
+
+            startActivity(new Intent(SplashActivity.this, LoginActivity.class));
+            finish();
+
+
+
+
+        }, 2000);
+    }
 }

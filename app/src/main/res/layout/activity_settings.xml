@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+
+
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Settings"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="30dp"/>
+
+
+
+        <!-- Change Password -->
+
+        <Button
+
+            android:id="@+id/btnChangePassword"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:minHeight="48dp"
+
+            android:text="Change Password"
+
+            android:layout_marginBottom="15dp"/>
+
+
+
+
+        <!-- About App -->
+
+        <Button
+
+            android:id="@+id/btnAboutApp"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:minHeight="48dp"
+
+            android:text="About App"
+
+            android:layout_marginBottom="15dp"/>
+
+
+
+
+        <!-- Logout -->
+
+        <Button
+
+            android:id="@+id/btnLogout"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:minHeight="48dp"
+
+            android:text="Logout"/>
+
+
+
+    </LinearLayout>
+
+
+</ScrollView>

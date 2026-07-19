@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Statistics"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:layout_gravity="center"
+            android:paddingBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/tvTotalUsers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Users : 0"
+            android:textSize="20sp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvTotalApplications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Applications : 0"
+            android:textSize="20sp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvAccepted"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Accepted : 0"
+            android:textSize="20sp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvRejected"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rejected : 0"
+            android:textSize="20sp"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
